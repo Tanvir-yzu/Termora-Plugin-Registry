@@ -1,0 +1,1 @@
+# Termora-Plugin-Registry
